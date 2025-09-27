@@ -1,0 +1,45 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    border: 10px solid bisque;
+    gap: 10px;
+    
+}
+
+.box1{
+    width: 300px;
+    height: 400px;
+    background-color: rgb(53, 21, 181);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.box2{
+    width: 300px;
+    height: 400px;
+    background-color: rgb(53, 21, 181); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.box3{
+    width: 300px;
+    height: 400px;
+    background-color: rgb(53, 21, 181);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.btn{
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+}
